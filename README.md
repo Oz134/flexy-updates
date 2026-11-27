@@ -8,7 +8,7 @@
 pm run tauri build
 2. **עדכן version.txt** - שנה את המספר, לדוגמה 1.1.0
 3. **צור Release ב-GitHub**:
-   - כנס ל: https://github.com/Oz134/flexy-updates/releases/new
+   - כנס ל: https://github.com/Oz134/flexy-updates/releases
    - Tag: 1.1.0
    - שם: Flexy Launcher 1.1.0
    - **העלה את Flexy.exe** כ-asset
